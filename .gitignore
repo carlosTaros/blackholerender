@@ -1,0 +1,19 @@
+# Ignore build artifacts
+build/
+.vs/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.idb
+*.ipdb
+*.iobj
+*.user
+*.suo
+*.db
+
+# Ignore system files
+.DS_Store
+Thumbs.db
